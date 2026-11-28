@@ -63,7 +63,7 @@ Based on these evaluation results, KNN was selected for the Streamlit applicatio
 ## Project Structure
 
 ```text
-Heart-Disease-Prediction/
+Heart-Stroke-Prediction/
 │
 ├── app.py
 ├── knn_heart_model.pkl
